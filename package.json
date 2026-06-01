@@ -1,5 +1,5 @@
 {
-  "name": "obsidian-day-progress-tracker",
+  "name": "day-progress-tracker",
   "version": "1.0.0",
   "description": "Keep track of how much time is left in the day with an elegant visual progress wheel and status bar widget.",
   "main": "main.js",

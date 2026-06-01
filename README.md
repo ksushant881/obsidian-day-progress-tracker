@@ -31,7 +31,7 @@ Once the plugin is approved in the community directory:
 ### 2. Manual Installation
 For immediate testing or manual deployment:
 1. Navigate to your vault's plugin directory: `.obsidian/plugins/`. (Create the `plugins` folder if it is missing).
-2. Create a folder named `obsidian-day-progress-tracker`.
+2. Create a folder named `day-progress-tracker`.
 3. Download the latest release from the [Releases]() page and copy the following files into that folder:
    * `manifest.json`
    * `main.js`
