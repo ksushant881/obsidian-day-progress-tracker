@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-day-progress-tracker",
+  "name": "Day Progress Tracker",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Keep track of how much time is left in the day with an elegant visual progress wheel and status bar widget.",
+  "author": "Antigravity",
+  "authorUrl": "https://github.com/Antigravity",
+  "isDesktopOnly": false
+}

@@ -1,0 +1,27 @@
+{
+  "name": "obsidian-day-progress-tracker",
+  "version": "1.0.0",
+  "description": "Keep track of how much time is left in the day with an elegant visual progress wheel and status bar widget.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production"
+  },
+  "keywords": [
+    "obsidian",
+    "plugin",
+    "timer",
+    "day-progress",
+    "countdown",
+    "productivity"
+  ],
+  "author": "Antigravity",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^16.11.7",
+    "builtin-modules": "^3.2.0",
+    "esbuild": "0.14.47",
+    "obsidian": "^1.1.1",
+    "typescript": "^4.7.4"
+  }
+}
